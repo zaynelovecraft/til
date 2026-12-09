@@ -7,33 +7,34 @@
 
 Concise, copy-pasteable engineering field notes on **Next.js App Router**, **React 19**, **TypeScript**, **Core Web Vitals**, **MCP servers**, and **macOS tooling** — written down as I hit them in day-to-day engineering. Longer deep dives live at **[zaynelovecraft.com/articles](https://www.zaynelovecraft.com/articles)**.
 
-**14 TILs** across **5 categories**.
+**17 TILs** across **5 categories**.
 
 ---
 
 ## Recent Notes
 
 <!-- RECENT-TILS:START -->
+- **[Fixing "Duplicate without user-selected canonical" on `/llms-full.txt`](performance-seo/canonical-link-header-for-llms-full-txt.md)** — `Core Web Vitals & Technical SEO` · *2026-12-09*
+- **[Migrating from Deprecated `priority` to `preload` + `fetchPriority` in Next.js 16](nextjs/nextjs-16-image-preload-replaces-priority.md)** — `Next.js & App Router` · *2026-12-09*
+- **[Stopping AI-Generated "Test Slop" with an `AGENTS.md` Testing Contract](ai-mcp/stopping-ai-test-slop-with-agents-md-contracts.md)** — `AI Systems & MCP Servers` · *2026-12-09*
 - **[Streaming Unawaited Server Promises Across RSC -> Client Boundaries with `use()`](nextjs/passing-promises-across-rsc-client-boundaries.md)** — `Next.js & App Router` · *2026-11-20*
 - **[Linking `Person`, `WebSite`, and `BlogPosting` Entities in a Single JSON-LD `@graph`](performance-seo/json-ld-entity-graph-id-linking.md)** — `Core Web Vitals & Technical SEO` · *2026-11-19*
 - **[Isolating Request Cookies from Cached Shells with `'use cache'`](nextjs/cache-components-use-cache-dynamic-boundaries.md)** — `Next.js & App Router` · *2026-11-18*
-- **[Why `console.log()` Corrupts `stdio` MCP Servers](ai-mcp/mcp-server-stdout-jsonrpc-corruption.md)** — `AI Systems & MCP Servers` · *2026-11-17*
-- **[Avoiding React 19 SSR Hydration Mismatches with Persisted Zustand Stores](react-typescript/zustand-ssr-hydration-without-mismatch.md)** — `React 19 & TypeScript` · *2026-11-16*
-- **[Automatic Per-Remote Git Identity Switching with `includeIf` (`hasconfig`)](macos-dx/url-scoped-git-identities-with-includeif.md)** — `macOS, Git & Developer Tooling` · *2026-11-15*
 <!-- RECENT-TILS:END -->
 
 ## Categories
 
-- [AI Systems & MCP Servers](#ai-systems-mcp-servers) (2)
+- [AI Systems & MCP Servers](#ai-systems-mcp-servers) (3)
 - [macOS, Git & Developer Tooling](#macos-git-developer-tooling) (2)
-- [Next.js & App Router](#nextjs-app-router) (4)
-- [Core Web Vitals & Technical SEO](#core-web-vitals-technical-seo) (3)
+- [Next.js & App Router](#nextjs-app-router) (5)
+- [Core Web Vitals & Technical SEO](#core-web-vitals-technical-seo) (4)
 - [React 19 & TypeScript](#react-19-typescript) (3)
 
 ---
 
 ### AI Systems & MCP Servers
 
+- [Stopping AI-Generated "Test Slop" with an `AGENTS.md` Testing Contract](ai-mcp/stopping-ai-test-slop-with-agents-md-contracts.md) — *2026-12-09*
 - [Why `console.log()` Corrupts `stdio` MCP Servers](ai-mcp/mcp-server-stdout-jsonrpc-corruption.md) — *2026-11-17*
 - [Two-Pass Structured Brief + Prose Generation with Zod Quality Gates](ai-mcp/two-pass-structured-generation-zod-gates.md) — *2026-11-09*
 
@@ -44,6 +45,7 @@ Concise, copy-pasteable engineering field notes on **Next.js App Router**, **Rea
 
 ### Next.js & App Router
 
+- [Migrating from Deprecated `priority` to `preload` + `fetchPriority` in Next.js 16](nextjs/nextjs-16-image-preload-replaces-priority.md) — *2026-12-09*
 - [Streaming Unawaited Server Promises Across RSC -> Client Boundaries with `use()`](nextjs/passing-promises-across-rsc-client-boundaries.md) — *2026-11-20*
 - [Isolating Request Cookies from Cached Shells with `'use cache'`](nextjs/cache-components-use-cache-dynamic-boundaries.md) — *2026-11-18*
 - [Zero-Compute Static XML & `llms.txt` Route Handlers in App Router](nextjs/route-handler-static-rss-without-edge-pitfalls.md) — *2026-11-14*
@@ -51,6 +53,7 @@ Concise, copy-pasteable engineering field notes on **Next.js App Router**, **Rea
 
 ### Core Web Vitals & Technical SEO
 
+- [Fixing "Duplicate without user-selected canonical" on `/llms-full.txt`](performance-seo/canonical-link-header-for-llms-full-txt.md) — *2026-12-09*
 - [Linking `Person`, `WebSite`, and `BlogPosting` Entities in a Single JSON-LD `@graph`](performance-seo/json-ld-entity-graph-id-linking.md) — *2026-11-19*
 - [Why Multiple `priority` Images Hurt Mobile LCP Instead of Helping](performance-seo/preventing-lcp-priority-cannibalization.md) — *2026-11-13*
 - [Zero-CLS Webfont Swaps with `next/font` Fallback Metric Overrides](performance-seo/cls-zero-font-swap-metric-overrides.md) — *2026-11-03*
